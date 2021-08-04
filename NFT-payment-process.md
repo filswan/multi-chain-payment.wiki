@@ -1,7 +1,7 @@
 ipfs.fileswan.com  upload interface
 Upload ready
 
-2. query Smart contract sufficient fund by  cid, perform backup
+- query Smart contract sufficient fund by cid, perform backup
 scheduler backup to filecoin network
 batch backup in one hour
 data_cid+miner return
@@ -11,3 +11,4 @@ backup status: completed
 chainlink scan deal status:
 release fund to filswan wallet (edited) 
 
+[web3 storage](https://filecoin.io/uploads/image-5.png)
