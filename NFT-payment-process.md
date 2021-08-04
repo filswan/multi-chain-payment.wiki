@@ -1,4 +1,4 @@
-ipfs.fileswan.com  upload interface
+ipfs server: ipfs.fileswan.com upload API
 Upload ready
 
 - query Smart contract sufficient fund by cid, perform backup
