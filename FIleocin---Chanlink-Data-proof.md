@@ -6,7 +6,7 @@ Scan deal from the browser
 By proposal id
 
 ```
- curl -X POST      -H "Content-Type: application/json"      --data '{
+ curl -X POST  -H "Content-Type: application/json"  --data '{
        "jsonrpc":"2.0",
        "method":"Filecoin.ClientGetDealInfo",
        "params":[
