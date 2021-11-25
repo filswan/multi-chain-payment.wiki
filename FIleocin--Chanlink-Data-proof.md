@@ -60,7 +60,11 @@ Post Proof to Polygon network
 
 
 ```
+## Data Flow
+
+Data source -Filecoin -> data aggregator-Filswan -> data provider - Filswan -> Chainlink Adapter - Filswan -> McP DAO unlock fund based on Chainlink Adapter
 ### post to chainlink contract
 * Batch submit
 * Avoid duplicate uploads
 ## Upload data to chainlink market
+
