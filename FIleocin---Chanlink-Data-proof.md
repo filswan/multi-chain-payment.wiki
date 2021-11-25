@@ -18,8 +18,10 @@ By proposal id
      }'      http://127.0.0.1:1234/rpc/v0
 
 by deal id:
+
 ```
 https://filfox.info/api/v1/deal/2783529
+
 https://calibration-api.filscout.com/api/v1/storagedeal/58160
 ```
 
