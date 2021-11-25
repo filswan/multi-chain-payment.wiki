@@ -1,6 +1,6 @@
 # Data Proof on multi-chain
 ## Problem
-As a user on other blockchain, we do have a native way to know if a storage deal is active on Filecoin network.
+As a user on other blockchain, we do not have a native way to know if a storage deal is active on Filecoin network.
 ## Solutions 
 Scan deal from the browser 
 By proposal id
