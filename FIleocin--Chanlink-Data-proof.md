@@ -66,9 +66,10 @@ Data source -Filecoin -> data aggregator-Filswan -> data provider - Filswan -> C
 * Batch submit
 * Avoid duplicate uploads
 ## Deal Matching
-scheduler to update status to trigger DAO
-Get by proposal id in local system
-* Proposal cid
-* Client Wallet
+scheduler to update status to trigger DAO unlock event
+* get deal id by proposal id
+* get deal_id from Chainlink filecoin adapter
+    * if matches trigger unlock
+    * else waiting for next check cycle
 
 
