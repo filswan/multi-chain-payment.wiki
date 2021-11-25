@@ -18,7 +18,6 @@ By proposal id
      }'      http://127.0.0.1:1234/rpc/v0
 
 
-
 ```
 by deal id:
 
@@ -66,5 +65,10 @@ Data source -Filecoin -> data aggregator-Filswan -> data provider - Filswan -> C
 ### post to chainlink contract
 * Batch submit
 * Avoid duplicate uploads
-## Upload data to chainlink market
+## Deal Matching
+scheduler to update status to trigger DAO
+Get by proposal id in local system
+* Proposal cid
+* Client Wallet
+
 
