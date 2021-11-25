@@ -58,5 +58,7 @@ status: 0
 }
 
 ```
-* post to chainlink contract
+### post to chainlink contract
+* Batch submit
+* Avoid duplicate uploads
 ## Upload data to chainlink market
