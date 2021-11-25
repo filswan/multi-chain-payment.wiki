@@ -70,6 +70,8 @@ scheduler to update status to trigger DAO unlock event
 * get deal id by proposal id
 * get deal_id from Chainlink filecoin adapter
     * if matches trigger unlock
+        *match client address
+        *match deal_cid (proposal id)
     * else waiting for next check cycle
 
 
