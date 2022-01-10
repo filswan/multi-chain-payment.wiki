@@ -3,8 +3,17 @@
 
 # Mumbai Testnet
 
-contract address: 0x8A61dEff846240ce57a36b0D83391260cD794db1
-fee: 0.0001 link token per call
+
+Chainlink info on Mumbai Testnet    ([chainlink official doc reference](https://docs.chain.link/docs/vrf-contracts/#polygon-matic-mumbai-testnet))
+
+|Item   |  Value |
+|---|---|
+| LINK Token  | 0x326C977E6efc84E512bB9C30f76E30c160eD06FB  |
+| VRF Coordinator  | 0x8C7382F9D8f56b33781fE506E897a4F1e2d17255  |
+| Key Hash  | 0x8C7382F9D8f56b33781fE506E897a4F1e2d17255  |
+| Fee  | 0.0001  (100000000000000) LINK |	
+
+our VRF consumer contract address: **0x8A61dEff846240ce57a36b0D83391260cD794db1**
 
 
 ## Before call
