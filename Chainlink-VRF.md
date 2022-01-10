@@ -10,9 +10,9 @@ fee: 0.0001 link token per call
 ## Before call
 
 make sure there is at least 0.0001 link in the contract, you can check it at here:
-https://mumbai.polygonscan.com/address/0xea3e5c22bf9a177f1deda90c780fec64808e70cd
+https://mumbai.polygonscan.com/address/0x8A61dEff846240ce57a36b0D83391260cD794db1
 
-if there is no chainlink, please send some link token into the contract. 
+please send some link tokens into the contract if there is not enough token. 
 
 ## Call steps (use script)
 
