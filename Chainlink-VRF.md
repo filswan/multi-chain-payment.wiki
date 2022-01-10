@@ -19,7 +19,7 @@ if there is no chainlink, please send some link token into the contract.
 * get main branch of https://github.com/filswan/multi-chain-payment
 
 * run command
-`cd on-chain
+`cd on-chain &&   
  yarn 
 `
 
@@ -27,7 +27,7 @@ if there is no chainlink, please send some link token into the contract.
 
 * prepare a wallet with native token
 
-* in .env file, put private key of the wallet token after `ownerPK=`
+* in .env file, put private key of the wallet after `ownerPK=`,  so the content of .env file should look like `ownerPK=a4c1b8xxxxxxxxxxxxxxxxxxx`
 
 * then run `npx hardhat run scripts/vrf-run.js --network matictest`
 
