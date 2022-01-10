@@ -40,6 +40,6 @@ if there is no chainlink, please send some link token into the contract.
 
 **1081427196673660255721997760466516`76281527649624926894172151677590036345769257** is the random number.
 
-## comments
+## Comments
 
 Generating a random number is a two steps process, after call function `getRandomNumber`, normally you need to wait for at least 3 blocks (20-60 seconds depends on different chain) to get the result.
