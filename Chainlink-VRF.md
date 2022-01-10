@@ -3,8 +3,12 @@
 
 # Mumbai Testnet
 
+### Mumbai network info   
+ 
+RPC URL: **https://matic-mumbai.chainstacklabs.com**      
+Chain ID: **80001**
 
-Chainlink info on Mumbai Testnet    ([chainlink official doc reference](https://docs.chain.link/docs/vrf-contracts/#polygon-matic-mumbai-testnet))
+### Chainlink info on Mumbai Testnet    ([chainlink official doc reference](https://docs.chain.link/docs/vrf-contracts/#polygon-matic-mumbai-testnet))
 
 |Item   |  Value |
 |---|---|
