@@ -29,7 +29,7 @@ if there is no chainlink, please send some link token into the contract.
 
 * in .env file, put private key of the wallet after `ownerPK=`,  so the content of .env file should look like `ownerPK=a4c1b8xxxxxxxxxxxxxxxxxxx`
 
-* then run `npx hardhat run scripts/vrf-run.js --network matictest`
+* run `npx hardhat run scripts/vrf-run.js --network matictest`
 
 **console will display following info**   
 > Executing contracts with the account: 0xE41c53Eb9fce0AC9D204d4F361e28a8f28559D54    
